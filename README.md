@@ -41,6 +41,8 @@ const Danny = {
 
 <div align="center">
 
-(˶ᵔ ᵕ ᵔ˶) gracias por visitar ♡
+### ପ(๑•ᴗ•๑)ଓ ♡ gracias por pasar por aquí ♡
+
+<img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjhldjF1Y2N2azNlb2NhcXBuOHVpdDVnN2RtZXUyZHN0emV0bjExYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/LZEacXfayePCgPnGn3/giphy.gif" width="220" alt="gato en la computadora" />
 
 </div>
